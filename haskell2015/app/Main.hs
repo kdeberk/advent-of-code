@@ -5,7 +5,7 @@ import Day2 (day2)
 import Day3 (day3)
 import Day4 (day4)
 import Day5 (day5)
-import Day6 (day6)
+-- import Day6 (day6)
 import Day7 (day7)
 import Day8 (day8)
 import Day9 (day9)
@@ -19,6 +19,9 @@ import Day16 (day16)
 import Day17 (day17)
 import Day18 (day18)
 import Day19 (day19)
+import Day20 (day20)
+import Day21 (day21)
+import Day22 (day22)
 
 -- day applies a day function to an input file.
 day :: Show a => String -> (String -> (String, a, a)) -> IO ()
@@ -34,7 +37,7 @@ main = do
   day "input/day3.txt" day3
   day "input/day4.txt" day4
   day "input/day5.txt" day5
-  day "input/day6.txt" day6
+  -- day "input/day6.txt" day6 Way too slow
   day "input/day7.txt" day7
   day "input/day8.txt" day8
   day "input/day9.txt" day9
@@ -48,4 +51,7 @@ main = do
   day "input/day17.txt" day17
   day "input/day18.txt" day18
   day "input/day19.txt" day19
+  day "input/day20.txt" day20
+  day "input/day21.txt" day21
+  day "input/day22.txt" day22
   return ()
